@@ -8,6 +8,8 @@ I like building small tools that people and coding agents can share. [This one](
 node ridge.mjs lttlin > ridge.svg
 ```
 
+[**Explore nine browser tools ↗**](https://lttlin.github.io/) · [中文工具箱](https://lttlin.github.io/zh/) · [MapDoctor](https://lttlin.github.io/MapDoctor/) · [GameForge](https://lttlin.github.io/GameForge/) · [PixelForge](https://lttlin.github.io/PixelForge/)
+
 <details>
 <summary>What happens if you flip one bit?</summary>
 
