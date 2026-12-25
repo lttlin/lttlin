@@ -1,6 +1,5 @@
 [![lttlin — a sunset over procedural mountain ridges and a radio tower](./ridge.svg)](./ridge.mjs)
 
-**把十次点击缩成一行命令，再把一行命令展开成一片山。**
 
 I like building small tools that people and coding agents can share. [This one](./ridge.mjs) turns a username into a landscape.
 
